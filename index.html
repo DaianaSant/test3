@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PocketPet BR</title>
+    <link rel="icon" href="1-0908198a.ico" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="login-modal" class="modal" style="display:flex;">
+        <div class="modal-content">
+             <img src="1-0908198a.ico" alt="">
+            <h2>Login</h2>
+            <h6>Digite Seu Nome</h6>
+            <input type="text" id="username-input" placeholder="Seu nome" style="margin-bottom:10px;width:80%;padding:8px;">
+            <button id="login-btn" class="action-button">Entrar</button>
+        </div>
+    </div>
+    <div class="side-menu">
+        <div class="menu-panel">
+            <h3>Menu:</h3>
+            <button id="save-game-btn" class="game-button secondary">💾 Salvar Jogo</button>
+            <button id="load-game-btn" class="game-button secondary">Carregar Jogo</button>
+            <button id="reset-game-btn" class="game-button danger">Reiniciar Jogo</button>
+        </div>
+        <button id="music-toggle-btn" class="game-button" style="margin-top:18px;">▶️ Tocar Música</button>
+    </div>
+    <div class="tamagotchi-container">
+        <h1>Seja Bem-Vindo</h1>
+        <audio id="bg-music" src="1-10. Inkwell Isle One (Piano).mp3" loop></audio>
+        <div class="tamagotchi-display">
+            <div id="pet-mood" class="pet-mood">😊</div>
+            <div id="pet-image" class="pet-image">🤰🏻</div>
+            <p id="pet-name" class="pet-name">Otavio</p>
+        </div>
+        <div class="status-panel">
+            <div class="status-item">
+                <span class="status-icon">🍔</span> Fome: <span id="status-hunger" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">😊</span> Felicidade: <span id="status-happiness" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">⚡</span> Energia: <span id="status-energy" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🧼</span> Higiene: <span id="status-cleanliness" class="status-value">100%</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">🎂</span> Idade: <span id="status-age" class="status-value">0 dias</span>
+            </div>
+            <div class="status-item">
+                <span class="status-icon">❤️</span> Saúde: <span id="status-health" class="status-value">100%</span>
+            </div>
+        </div>
+        <div class="action-buttons">
+            <button id="action-feed" class="action-button">🍔 Alimentar</button>
+            <button id="action-play" class="action-button">⚽ Brincar</button>
+            <button id="action-sleep" class="action-button">😴 Dormir</button>
+            <button id="action-clean" class="action-button">🧼 Limpar</button>
+        </div>
+        <div id="message-box" class="modal">
+            <div class="modal-content">
+                <p id="message-text"></p>
+                <button id="close-message-btn" class="action-button">OK</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
